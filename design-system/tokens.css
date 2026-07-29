@@ -1,0 +1,120 @@
+/**
+ * Airbnb — Style Reference
+ * Design tokens as plain CSS custom properties.
+ * Source of truth: ./DESIGN.md
+ *
+ * Theme: light. Import once at the root of the app:
+ *   @import "./design-system/tokens.css";
+ */
+
+:root {
+  /* ── Colors ───────────────────────────────────────────────────────────── */
+  --color-rausch: #ff385c;      /* Brand accent: logo, search submit, active heart. Not a text color. */
+  --color-rausch-600: #e00b41;  /* Hover / pressed state of Rausch surfaces */
+  --color-hof: #222222;         /* Primary text, headings, icon strokes, inverse surfaces */
+  --color-foggy: #6a6a6a;       /* Secondary text, metadata, helper copy */
+  --color-grey-500: #c1c1c1;    /* Disabled text, placeholders, muted icon strokes */
+  --color-bebe: #ebebeb;        /* Hairlines, dividers, input underlines */
+  --color-deco: #dddddd;        /* Muted container surfaces, skeletons, disabled cards */
+  --color-faint: #f7f7f7;       /* Page canvas, footer surface, interactive hover fill */
+  --color-white: #ffffff;       /* Card surfaces, inputs, modals */
+
+  /* ── Typography — families ────────────────────────────────────────────── */
+  /* Substitutes if Cereal is unavailable: Circular, Inter, DM Sans */
+  --font-airbnb-cereal-vf: 'Airbnb Cereal VF', ui-sans-serif, system-ui, -apple-system,
+    BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+  /* Enable the 'salt' alternate glyphs wherever the family is applied */
+  --font-feature-airbnb: "salt" on;
+
+  /* ── Typography — scale ───────────────────────────────────────────────── */
+  --text-caption: 11px;
+  --leading-caption: 1.18;
+
+  --text-ui: 16px;
+  --leading-ui: 1.25;
+
+  --text-subheading: 20px;
+  --leading-subheading: 1.2;
+  --tracking-subheading: -0.18px;
+
+  --text-heading-sm: 22px;
+  --leading-heading-sm: 1.18;
+  --tracking-heading-sm: -0.44px;
+
+  --text-heading: 28px;
+  --leading-heading: 1.43;
+
+  /* Additional sizes documented in DESIGN.md (§Tokens — Typography) but absent
+     from its scale table. Body 14px/1.43 is the content backbone. */
+  --text-badge: 12px;
+  --leading-badge: 1.25;
+  --text-meta: 13px;
+  --leading-meta: 1.38;
+  --text-body: 14px;
+  --leading-body: 1.43;
+  --text-card-title: 21px;
+  --leading-card-title: 1.18;
+
+  /* ── Typography — weights ─────────────────────────────────────────────── */
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700; /* 28px page titles and 21px card-title emphasis only */
+
+  /* ── Spacing (base unit 4px, compact density) ─────────────────────────── */
+  --spacing-unit: 4px;
+  --spacing-4: 4px;
+  --spacing-8: 8px;
+  --spacing-12: 12px;
+  --spacing-16: 16px;
+  --spacing-20: 20px;
+  --spacing-24: 24px;
+  --spacing-28: 28px;
+  --spacing-32: 32px;
+  --spacing-40: 40px;
+  --spacing-44: 44px;
+  --spacing-48: 48px;
+
+  /* ── Layout ───────────────────────────────────────────────────────────── */
+  --page-max-width: 1440px;
+  --page-gutter: 40px;
+  --section-gap: 48px;
+  --card-padding: 12px;
+  --element-gap: 12px;
+
+  /* ── Border radius — raw ramp ─────────────────────────────────────────── */
+  --radius-sm: 1.5px;
+  --radius-md: 4px;
+  --radius-lg: 8px;
+  --radius-xl: 14px;
+  --radius-2xl: 20px;
+  --radius-3xl: 32px;
+  --radius-full: 50px;
+  --radius-full-2: 100px;
+  --radius-full-3: 9999px;
+
+  /* ── Border radius — semantic (prefer these) ──────────────────────────── */
+  --radius-cards: 12px;
+  --radius-badges: 9999px;
+  --radius-inputs: 8px;
+  --radius-avatars: 9999px;
+  --radius-buttons: 9999px;
+  --radius-search-bar: 9999px;
+
+  /* ── Surfaces ─────────────────────────────────────────────────────────── */
+  --surface-canvas: #f7f7f7;         /* 0 — page background */
+  --surface-card: #ffffff;           /* 1 — cards, inputs, nav pills */
+  --surface-muted-surface: #dddddd;  /* 2 — skeletons, disabled cards */
+  --surface-inverse: #222222;        /* 3 — inverse buttons, high-contrast overlays */
+
+  /* ── Elevation ────────────────────────────────────────────────────────── */
+  --shadow-subtle: rgba(0, 0, 0, 0.02) 0px 0px 0px 1px,
+    rgba(0, 0, 0, 0.04) 0px 2px 6px 0px,
+    rgba(0, 0, 0, 0.1) 0px 4px 8px 0px;
+  --shadow-search-bar: var(--shadow-subtle);
+  --shadow-overlay: 0 8px 28px rgba(0, 0, 0, 0.28);
+  --shadow-dropdown: 0 6px 20px rgba(0, 0, 0, 0.2);
+  --shadow-tooltip: 0 2px 4px rgba(0, 0, 0, 0.18);
+  /* Listing cards carry no shadow — separation is canvas vs. card value contrast. */
+}
